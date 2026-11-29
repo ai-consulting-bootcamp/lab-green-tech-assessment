@@ -1,0 +1,9 @@
+{
+  "source": "Simulated Google Drive metadata and downloaded bytes",
+  "product_type": "Centrifugal pump",
+  "documents": [
+    {"id": "rfq-001", "revision": "1", "path": "pump_rfq.txt"},
+    {"id": "rfq-001", "revision": "1", "path": "pump_rfq.txt"},
+    {"id": "scan-002", "revision": "1", "path": "scan_only.pdf"}
+  ]
+}

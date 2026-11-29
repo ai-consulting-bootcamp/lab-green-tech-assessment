@@ -1,0 +1,160 @@
+{
+  "scope": "local replay of synthetic Drive metadata and downloaded file",
+  "intake_events": [
+    {
+      "source_id": "rfq-001",
+      "revision": "1",
+      "file": "pump_rfq.txt",
+      "bytes_read": 130,
+      "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+      "status": "processed"
+    },
+    {
+      "source_id": "rfq-001",
+      "revision": "1",
+      "file": "pump_rfq.txt",
+      "bytes_read": 130,
+      "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+      "status": "duplicate_processing_skipped"
+    },
+    {
+      "source_id": "scan-002",
+      "revision": "1",
+      "file": "scan_only.pdf",
+      "status": "skipped_unsupported_format"
+    }
+  ],
+  "proposed_attributes": [
+    {
+      "field_id": "volumetric_flow_rate",
+      "name": "Flow rate",
+      "type": "decimal",
+      "unit": "m³/h",
+      "example": "45 m³/h",
+      "evidence": {
+        "source_id": "rfq-001",
+        "revision": "1",
+        "file": "pump_rfq.txt",
+        "bytes_read": 130,
+        "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+        "status": "processed",
+        "line": 2,
+        "text": "Flow rate: 45 m³/h"
+      }
+    },
+    {
+      "field_id": "differential_head",
+      "name": "Differential head",
+      "type": "decimal",
+      "unit": "m",
+      "example": "32 m",
+      "evidence": {
+        "source_id": "rfq-001",
+        "revision": "1",
+        "file": "pump_rfq.txt",
+        "bytes_read": 130,
+        "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+        "status": "processed",
+        "line": 3,
+        "text": "Differential head: 32 m"
+      }
+    },
+    {
+      "field_id": "wetted_material",
+      "name": "Wetted material",
+      "type": "text",
+      "unit": null,
+      "example": "316L stainless steel",
+      "evidence": {
+        "source_id": "rfq-001",
+        "revision": "1",
+        "file": "pump_rfq.txt",
+        "bytes_read": 130,
+        "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+        "status": "processed",
+        "line": 4,
+        "text": "Wetted material: 316L stainless steel"
+      }
+    }
+  ],
+  "review": {
+    "reviewer": "lab-demo-reviewer",
+    "decision": "approve",
+    "expected_candidate_names": [
+      "Flow rate",
+      "Differential head",
+      "Wetted material"
+    ],
+    "renames": {
+      "Flow rate": "Volumetric flow rate"
+    },
+    "required_for_quote": [
+      "Volumetric flow rate",
+      "Differential head"
+    ]
+  },
+  "sqlite_readback": {
+    "product_type": "Centrifugal pump",
+    "version": 1,
+    "reviewer": "lab-demo-reviewer",
+    "attributes": [
+      {
+        "field_id": "volumetric_flow_rate",
+        "name": "Volumetric flow rate",
+        "type": "decimal",
+        "unit": "m³/h",
+        "example": "45 m³/h",
+        "evidence": {
+          "source_id": "rfq-001",
+          "revision": "1",
+          "file": "pump_rfq.txt",
+          "bytes_read": 130,
+          "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+          "status": "processed",
+          "line": 2,
+          "text": "Flow rate: 45 m³/h"
+        },
+        "required_for_quote": true
+      },
+      {
+        "field_id": "differential_head",
+        "name": "Differential head",
+        "type": "decimal",
+        "unit": "m",
+        "example": "32 m",
+        "evidence": {
+          "source_id": "rfq-001",
+          "revision": "1",
+          "file": "pump_rfq.txt",
+          "bytes_read": 130,
+          "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+          "status": "processed",
+          "line": 3,
+          "text": "Differential head: 32 m"
+        },
+        "required_for_quote": true
+      },
+      {
+        "field_id": "wetted_material",
+        "name": "Wetted material",
+        "type": "text",
+        "unit": null,
+        "example": "316L stainless steel",
+        "evidence": {
+          "source_id": "rfq-001",
+          "revision": "1",
+          "file": "pump_rfq.txt",
+          "bytes_read": 130,
+          "sha256": "935040911de2c4ac04c23279146263792b06c0e0f3b0197eb7b6d69d77eb5a16",
+          "status": "processed",
+          "line": 4,
+          "text": "Wetted material: 316L stainless steel"
+        },
+        "required_for_quote": false
+      }
+    ]
+  },
+  "xlsx_readback_verified": true,
+  "model_calls": 0,
+  "energy_or_carbon_measured": false
+}

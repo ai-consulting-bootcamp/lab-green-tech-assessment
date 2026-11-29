@@ -1,0 +1,4 @@
+Synthetic historical RFQ for a centrifugal pump
+Flow rate: 45 m³/h
+Differential head: 32 m
+Wetted material: 316L stainless steel

@@ -1,0 +1,7 @@
+{
+  "reviewer": "lab-demo-reviewer",
+  "decision": "approve",
+  "expected_candidate_names": ["Flow rate", "Differential head", "Wetted material"],
+  "renames": {"Flow rate": "Volumetric flow rate"},
+  "required_for_quote": ["Volumetric flow rate", "Differential head"]
+}
