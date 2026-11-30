@@ -12,12 +12,22 @@ This lab is **hands-on and presentation-shaped**: you will **build a short slide
 
 You still choose **Path A** (forward-looking use case) or **Path B** (retrofit audit of something you already built). **Submit at least one path**; both paths end in the **same slide deliverable shape**. Doing both paths is welcome if you have time.
 
+## Core path
+
+1. Complete **Path A — Forward-looking green tech assessment**.
+2. Complete **First 10-minute win (Path A)**.
+3. Complete **CFU checkpoints (Path A) — Scaffolded steps → remove training wheels**.
+4. Complete **CFU checkpoints (Path B)**.
+5. Complete **Retrofit audit template**.
+
+> **Work requirement:** The tips provide guidance and partial templates. They do not provide the complete solution. You must do the work, run the checks, and explain your own result.
+
 ## Lesson alignment
 
 - **Learning objectives:**
   - **Path A:** By the end, you can **apply** green-software thinking to a defined AI use case, **defend** your assessment in a stakeholder-style deck, and **propose** GSF-aligned solutions with traceable links to pillars and/or named patterns.
   - **Path B:** By the end, you can **audit** an existing bootcamp artifact, **defend** your findings in a deck, and **prioritize** improvements using the same GSF framing.
-- **Uses concepts from today:** GSF pillars, honest framing (no greenwashing), **SCI-style thinking** (functional unit **R**, boundaries, what you would measure), and optional pattern references from the official catalog.
+- **Uses concepts from today:** GSF pillars, honest framing (no greenwashing), **SCI-style thinking** (functional unit **R**, boundaries, what you would measure), and optional pattern references from the [Green Software Patterns catalog](https://patterns.greensoftware.foundation/).
 
 ---
 
@@ -151,3 +161,50 @@ Use this path if you prefer **“consultant reviewing legacy work”** instead o
 - **Hint 2:** For each solution slide, use a tiny footer: **Pillar:** … so you never orphan a recommendation.
 - **Hint 3:** Pair **smaller model** with a **quality check** (sample eval), not blind downgrades — say that on the slide.
 - **Hint 4:** Borrow **measurement** vocabulary from the lesson (SCI, **R**, boundaries, grid intensity) in one slide; keep it accurate, not buzzwordy.
+
+---
+
+## Submission Guidelines
+
+Submit one `lab_proof.md` with the code or workflow export, one run or query with its input, the evidence it produced, the final output, and one failure or limitation you hit.
+
+- Make `lab_proof.md` the entry point for the reviewer.
+- Keep supporting files next to it and link them from `lab_proof.md`.
+
+## Progressive tips and templates
+
+Use this section after you try the core path.
+
+### Tip 1: Complete one checkpoint
+
+Finish one task and record its evidence before you start the next task.
+
+### Tip 2: Open only the help for the current task
+
+If the lab contains a collapsed code block, open the block for the current step. The block is a partial template. It is not the complete solution.
+
+### Tip 3: Ask for one missing piece
+
+If you are stuck, state the task, the result you expected, the result you observed, and the smallest check you tried.
+
+## Learning flow and CFU
+
+Use this workflow for the lab.
+
+1. Complete the core path before you start optional work.
+2. Work on one step at a time. Use a 20-minute work block.
+3. After each block, write one sentence: what changed, what you observed, or what you will check next.
+4. If you are stuck for 10 minutes, stop. Record the symptom, two possible causes, and the smallest next check.
+5. Use AI for explanation, review, or debugging. Keep the final code, evidence, and decisions in your own files.
+
+### CFU check
+
+Submit `lab_proof.md` with these five items:
+
+- The lab goal and the artifact that you changed.
+- One input or run and the evidence that it produced.
+- The final output.
+- One failure, limitation, or unanswered question.
+- One reusable rule for your next lab.
+
+Use short sentences. Name files, commands, inputs, and outputs. This check supports clear technical writing, focused task steps, and structured reflection.

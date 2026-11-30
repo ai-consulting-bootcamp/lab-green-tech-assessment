@@ -1,7 +1,5 @@
 # Defend your stack's carbon story
 
-**Track:** Module 7 — Green tech · **When:** Week 8, Day 1 · **Status:** Required
-
 This repository contains everything you need for this lab.
 
 ## Files
